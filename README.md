@@ -1,248 +1,148 @@
-<!--
-╔══════════════════════════════════════════════════════════════╗
-║                 MARISHA VASHINI | GITHUB                     ║
-║             Replace all placeholders with your details       ║
-╚══════════════════════════════════════════════════════════════╝
--->
 
-<!-- 🌸 RESPONSIVE LIGHT / DARK BANNER -->
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:F8BBD0,50:EF93C4,100:FF69B4&height=220&section=header&text=Marisha%20Vashini&fontSize=48&fontColor=FFFFFF&animation=fadeIn&fontAlignY=35&desc=Developer%20%7C%20Data%20Science%20Enthusiast&descAlignY=55&descSize=17"/>
-    <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:FFE4F1,50:F8BBD0,100:EF93C4&height=220&section=header&text=Marisha%20Vashini&fontSize=48&fontColor=7A2856&animation=fadeIn&fontAlignY=35&desc=Developer%20%7C%20Data%20Science%20Enthusiast&descAlignY=55&descSize=17"/>
-    <img src="https://capsule-render.vercel.app/api?type=waving&color=0:FFE4F1,50:F8BBD0,100:EF93C4&height=220&section=header&text=Marisha%20Vashini&fontSize=48&fontColor=7A2856&animation=fadeIn&fontAlignY=35&desc=Developer%20%7C%20Data%20Science%20Enthusiast&descAlignY=55&descSize=17" width="100%" alt="Pink GitHub banner"/>
-  </picture>
+<!-- 🌸 PINK & LAVENDER GITHUB PROFILE -->
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FBCFE8,50:E9D5FF,100:C4B5FD&height=200&section=header&text=Marisha%20Vashini%20S&fontSize=42&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38" width="100%"/>
+
+# Hey there, I'm Marisha Vashini S! 👋
+
+<img src="https://readme-typing-svg.demolab.com?font=Georgia&weight=600&size=21&duration=3000&pause=1000&color=C084FC&center=true&vCenter=true&width=650&lines=B.Sc+Data+Science+Student+%F0%9F%8C%B8;AI+%26+Machine+Learning+Enthusiast+%F0%9F%A4%96;Aspiring+Web+Developer+%F0%9F%92%BB;Turning+Curiosity+Into+Code+%E2%9C%A8" alt="Typing SVG" />
+
+<p>
+  <i>Turning curiosity into code, and ideas into impact.</i>
 </p>
 
-<!-- 🌷 INTRODUCTION -->
-<h1 align="center">Hey there, I'm Marisha Vashini S 👋</h1>
-
-<p align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=500&size=22&duration=3000&pause=1000&color=EF93C4&center=true&vCenter=true&width=650&lines=Welcome+to+my+GitHub+profile+%F0%9F%8C%B8;Data+Science+Enthusiast+%F0%9F%93%8A;Python+Developer+%F0%9F%90%8D;Exploring+AI+%26+Machine+Learning+%F0%9F%A4%96;Turning+Ideas+Into+Reality+%E2%9C%A8" alt="Typing SVG"/>
-  </a>
+<p>
+  <img src="https://komarev.com/ghpvc/?username=marishavashinis&label=PROFILE+VIEWS&color=E9A8D4&style=flat-square" />
+  <img src="https://img.shields.io/github/followers/marishavashinis?label=Followers&style=flat-square&color=D8B4FE" />
 </p>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Status-Always%20Learning-EF93C4?style=for-the-badge&logo=github&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Focus-Data%20Science-F8BBD0?style=for-the-badge&logo=databricks&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Made%20With-Curiosity-FF69B4?style=for-the-badge&logo=heart&logoColor=white"/>
+</div>
+
+---
+
+## 🌷 About Me
+
+<img align="right" width="180" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" />
+
+Hello! I'm **Marisha Vashini S**, a B.Sc. Data Science student passionate about technology, creativity, and continuous learning.
+
+- 🎓 Currently pursuing B.Sc. Data Science.
+- 📊 Interested in Data Science and Data Analytics.
+- 🤖 Exploring Artificial Intelligence & Machine Learning.
+- 💻 Learning Full Stack Web Development.
+- 🚀 Love building creative and meaningful projects.
+- ✍️ Passionate about writing, music, and content creation.
+- 🌱 Always curious to learn something new!
+
+<br clear="right"/>
+
+---
+
+## 💻 Tech Stack & Tools
+
+### Programming Languages
+
+<p>
+<img src="https://skillicons.dev/icons?i=python,mysql,html,css,js" />
 </p>
 
-<!-- 🌸 GITHUB PROFILE BADGES -->
-<p align="center">
-  <a href="https://github.com/YOUR_USERNAME?tab=followers">
-    <img src="https://img.shields.io/github/followers/YOUR_USERNAME?label=Followers&style=for-the-badge&color=EF93C4&logo=github&logoColor=white" alt="GitHub Followers"/>
-  </a>
-  <a href="https://github.com/YOUR_USERNAME?tab=repositories">
-    <img src="https://img.shields.io/github/stars/YOUR_USERNAME?label=Stars&style=for-the-badge&color=F8BBD0&logo=github&logoColor=white" alt="GitHub Stars"/>
-  </a>
-  <img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&label=Profile%20Views&color=FF69B4&style=for-the-badge" alt="Profile Views"/>
+### Frameworks & Libraries
+
+<p>
+<img src="https://skillicons.dev/icons?i=flask,react" />
+<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
+<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
 </p>
 
-<br/>
+### Development Tools
 
-<!-- 🌷 ABOUT ME -->
-<h2 align="center">🌷 About Me</h2>
-
-<table align="center" width="100%" border="0">
-  <tr>
-    <!-- 65% TEXT -->
-    <td width="65%" valign="middle">
-      <h3>Hey! I'm Marisha ✨</h3>
-      <p>
-        I'm a passionate <b>Data Science student and aspiring developer</b>
-        who loves exploring technology, solving problems, and building
-        meaningful projects.
-      </p>
-      <p>🌸 Currently exploring: <b>YOUR_CURRENT_LEARNING_TOPIC</b></p>
-      <p>💻 Interested in: <b>Data Science, AI, ML & Web Development</b></p>
-      <p>🧠 Learning: <b>YOUR_CURRENT_TECHNOLOGIES</b></p>
-      <p>🚀 Working on: <b>YOUR_CURRENT_PROJECT</b></p>
-      <p>🎯 Goal: <b>YOUR_CAREER_GOAL</b></p>
-      <p>💌 Fun fact: <b>YOUR_FUN_FACT</b></p>
-      <p>
-        <i>"Creating something meaningful, one line of code at a time."</i>
-      </p>
-    </td>
-
-    <!-- 35% IMAGE -->
-    <td width="35%" align="center" valign="middle">
-      <img src="YOUR_PROFILE_IMAGE_URL"
-           width="220"
-           alt="Marisha's Profile Illustration"/>
-    </td>
-  </tr>
-</table>
-
-<br/>
-
-<!-- 🌸 TECH STACK -->
-<h2 align="center">💻 Tech Stack & Tools</h2>
-
-<p align="center">
-  <i>Technologies I use, explore and love working with.</i>
+<p>
+<img src="https://skillicons.dev/icons?i=git,github,vscode" />
 </p>
 
-<h3 align="center">Programming Languages</h3>
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,java,js,html,css,c&theme=light" />
+---
+
+## 🧠 Currently Learning
+
+<p>
+<img src="https://img.shields.io/badge/Artificial_Intelligence-D8B4FE?style=for-the-badge&logoColor=white" />
+<img src="https://img.shields.io/badge/Machine_Learning-F9A8D4?style=for-the-badge&logoColor=white" />
+<img src="https://img.shields.io/badge/Web_Development-C4B5FD?style=for-the-badge&logoColor=white" />
 </p>
 
-<h3 align="center">Data Science & Machine Learning</h3>
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=numpy,pandas,sklearn,tensorflow&theme=light" />
-</p>
+---
 
-<h3 align="center">Web Development & Database</h3>
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=react,nodejs,flask,express,sqlite,mysql&theme=light" />
-</p>
+## 🚀 Featured Projects
 
-<h3 align="center">Tools & Platforms</h3>
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,visualstudio,figma,powerbi&theme=light" />
-</p>
+### 1. AI Women Legal Assistant
+An AI-focused project designed around women's legal awareness and assistance.
 
-<br/>
+### 2. Time Bank
+A project exploring the concept of time-based exchange and community collaboration.
 
-<!-- 🌷 GITHUB STATISTICS -->
-<h2 align="center">📊 GitHub Statistics</h2>
+---
 
-<p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&hide_border=true&bg_color=FFF5FA&title_color=EF93C4&icon_color=FF69B4&text_color=7A2856&ring_color=EF93C4&include_all_commits=true" alt="GitHub Stats"/>
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&hide_border=true&bg_color=FFF5FA&title_color=EF93C4&text_color=7A2856" alt="Top Languages"/>
-</p>
+## 📊 GitHub Statistics
 
-<br/>
+<div align="center">
 
-<!-- 🌸 GITHUB STREAK -->
-<h2 align="center">🔥 Contribution Streak</h2>
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=marishavashinis&show_icons=true&theme=catppuccin_mocha&hide_border=true&border_radius=15" />
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=default&hide_border=true&background=FFF5FA&ring=EF93C4&fire=FF69B4&currStreakLabel=EF93C4&sideLabels=7A2856&currStreakNum=FF69B4&sideNums=EF93C4&dates=9E7890" width="75%" alt="GitHub Streak"/>
-</p>
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=marishavashinis&layout=compact&theme=catppuccin_mocha&hide_border=true&border_radius=15" />
 
-<br/>
+<img width="70%" src="https://streak-stats.demolab.com?user=marishavashinis&theme=catppuccin-mocha&hide_border=true&border_radius=15" />
 
-<!-- 🌷 ACTIVITY GRAPH -->
-<h2 align="center">🌸 Contribution Activity</h2>
+</div>
 
-<p align="center">
-  <a href="https://github.com/YOUR_USERNAME">
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&bg_color=FFF5FA&color=7A2856&line=EF93C4&point=FF69B4&area=true&hide_border=true" width="100%" alt="GitHub Activity Graph"/>
-  </a>
-</p>
+---
 
-<br/>
+## 🏆 GitHub Trophies
 
-<!-- 🌸 CONTRIBUTION SNAKE -->
-<h2 align="center">🐍 Watch My Contributions Get Eaten!</h2>
+<div align="center">
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_USERNAME/output/github-contribution-grid-snake-dark.svg"/>
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_USERNAME/output/github-contribution-grid-snake.svg"/>
-    <img src="https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_USERNAME/output/github-contribution-grid-snake.svg" alt="Contribution Snake Animation"/>
-  </picture>
-</p>
+<img src="https://github-profile-trophy.vercel.app/?username=marishavashinis&theme=discord&no-frame=true&no-bg=true&margin-w=8" width="100%" />
 
-<!--
-GITHUB ACTION SETUP:
+</div>
 
-1. Create a repository named YOUR_USERNAME.
-2. Create .github/workflows/snake.yml.
-3. Add the following workflow.
-4. Enable GitHub Actions and run the workflow.
-5. Make sure the output branch is configured.
+---
 
-Save the following as .github/workflows/snake.yml:
+## 🌸 Beyond Coding
 
-name: Generate Contribution Snake
+When I'm not coding, you'll probably find me:
 
-on:
-  schedule:
-    - cron: "0 0 * * *"
-  workflow_dispatch:
+- ✍️ Writing poems, blogs, and creative thoughts.
+- 🎵 Exploring music and melodies.
+- 📸 Creating content and editing pictures.
+- 🌙 Finding inspiration in art and little things.
 
-permissions:
-  contents: write
+<i>"Creativity is intelligence having fun."</i>
 
-jobs:
-  generate:
-    runs-on: ubuntu-latest
-    steps:
-      - name: Generate Snake
-        uses: Platane/snk@v3
-        with:
-          github_user_name: YOUR_USERNAME
-          outputs: |
-            dist/github-contribution-grid-snake.svg
-            dist/github-contribution-grid-snake-dark.svg?palette=github-dark
+---
 
-      - name: Push Snake Animation
-        uses: crazy-max/ghaction-github-pages@v4
-        with:
-          target_branch: output
-          build_dir: dist
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+## 📬 Let's Connect!
 
--->
+<div align="center">
 
-<br/>
+<a href="mailto:marishavashinis@gmail.com">
+<img src="https://img.shields.io/badge/Gmail-F9A8D4?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
 
-<!-- 🌷 CONNECT WITH ME -->
-<h2 align="center">💌 Let's Connect!</h2>
+<a href="https://www.linkedin.com/in/marisha-vashini-s-489b22452/">
+<img src="https://img.shields.io/badge/LinkedIn-C4B5FD?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
 
-<p align="center">
-  <i>Have an idea, opportunity, or just want to say hello? Let's connect!</i>
-</p>
+<a href="https://github.com/marishavashinis">
+<img src="https://img.shields.io/badge/GitHub-E9D5FF?style=for-the-badge&logo=github&logoColor=black" />
+</a>
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/YOUR_LINKEDIN_USERNAME/">
-    <img src="https://img.shields.io/badge/LinkedIn-EF93C4?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-  <a href="https://x.com/YOUR_X_USERNAME">
-    <img src="https://img.shields.io/badge/X-F8BBD0?style=for-the-badge&logo=x&logoColor=7A2856" alt="X"/>
-  </a>
-  <a href="https://www.instagram.com/YOUR_INSTAGRAM_USERNAME/">
-    <img src="https://img.shields.io/badge/Instagram-FF69B4?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
-  </a>
-  <a href="https://www.tiktok.com/@YOUR_TIKTOK_USERNAME">
-    <img src="https://img.shields.io/badge/TikTok-EF93C4?style=for-the-badge&logo=tiktok&logoColor=white" alt="TikTok"/>
-  </a>
-  <a href="https://www.youtube.com/@YOUR_YOUTUBE_CHANNEL">
-    <img src="https://img.shields.io/badge/YouTube-F8BBD0?style=for-the-badge&logo=youtube&logoColor=7A2856" alt="YouTube"/>
-  </a>
-  <a href="mailto:YOUR_EMAIL@gmail.com">
-    <img src="https://img.shields.io/badge/Email-FF69B4?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-  </a>
-</p>
+<br/><br/>
 
-<br/>
+**Thanks for visiting my profile! 💜**
 
-<!-- 🌸 QUOTE -->
-<p align="center">
-  <i>
-    "Dream big, stay curious, keep creating.
-    The best version of me is still under development."
-  </i>
-</p>
+<i>Keep learning. Keep creating. Keep growing. 🌷</i>
 
-<br/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:C4B5FD,50:E9D5FF,100:FBCFE8&height=120&section=footer" width="100%"/>
 
-<!-- 🌷 FOOTER -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF69B4,50:EF93C4,100:F8BBD0&height=120&section=footer&animation=fadeIn" width="100%" alt="Pink Footer"/>
-</p>
-
-<p align="center">
-  <b>Thanks for visiting my little corner of GitHub! 🌸</b>
-</p>
-
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Poppins&size=15&duration=3000&pause=1000&color=EF93C4&center=true&vCenter=true&width=450&lines=Keep+Learning+%E2%9C%A8;Keep+Building+%F0%9F%8C%B7;Keep+Growing+%F0%9F%92%97" alt="Footer Typing"/>
-</p>
-
-<!-- END OF README -->
+</div>
